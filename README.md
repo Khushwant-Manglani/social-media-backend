@@ -1,4 +1,4 @@
-# 📌 Social Media Question App – Spring Boot Backend
+# 📌 Social Media Backend API
 
 A RESTful backend application built with **Spring Boot** that supports **JWT-based authentication**, **refresh tokens**, and **social media–like features** such as posts, comments, likes, and user activity tracking.
 
